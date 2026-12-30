@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SmartShop</title><link rel="stylesheet" href="style.css"></head><body>
+
+<header><h1>SmartShop</h1><p>Everyday tech and essentials.</p></header>
+<main>
+<div class="row"><input id="search" placeholder="Search products">
+<select id="category"><option value="">All categories</option></select>
+<button id="cartBtn">Cart (<span id="cartCount">0</span>)</button></div>
+<section id="products" class="grid"></section>
+<section id="cartPanel" hidden><h2>Your cart</h2><div id="cartItems"></div>
+<p><strong>Total: BDT <span id="cartTotal">0</span></strong></p>
+<button id="checkoutBtn">Checkout</button> <p id="checkoutMsg"></p></section>
+</main>
+<script src="app.js"></script></body></html>
